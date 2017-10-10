@@ -23,3 +23,6 @@ if ((Speed==Turn)==(Strafe==0)){
 This programming section makes it so if the robot is stopped, it won't move, but if it's supposed to go backwards it will.
 * Edited ChassisTeleOpV2 once again so it would strafe correctly. I switched some subtraction and addition signs and if you want to see the details just look at the commits. Before it would have the front left wheel go backward, the front right wheel go backward, the back left wheel go forward, and the back right wheel go forward. That isn't what we want and it's already pretty darn confusing so if you're curious here is a [link](https://github.com/FTC7393/EVLib/wiki/Mecanum-Wheels) that explains the Mechanum wheels's strafing abilities a bit.
 * _IT STILL DOESN'T WORK_
+* My fellow team member has been working on their program, but we decided to use mine instead because it was working better.
+Well that's about it. The next update will be on Thursday, the 12th... probably
+     -_Xander_
