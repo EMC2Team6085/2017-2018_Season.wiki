@@ -1,0 +1,1 @@
+As you can probably tell, I don't want to do this anymore. The last wiki page was a month ago. This GitHub is like dong a second engineering notebook. I probably won't be back until the summer. See ya!
